@@ -1,4 +1,4 @@
-// Pestañas «Quiero aprender» y «Quiero enseñar»: cambian el texto y la captura.
+// Pestañas Quiero aprender y Quiero enseñar: cambian el texto y la captura.
 const pestanas = [...document.querySelectorAll('[role="tab"]')];
 const contenidos = [...document.querySelectorAll('[data-captura]')];
 
