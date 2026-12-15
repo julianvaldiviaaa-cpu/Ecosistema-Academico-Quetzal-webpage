@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ecosistema Académico Quetzal: cursos gratis para Windows</title>
+    <meta
+      name="description"
+      content="Descarga Ecosistema Académico Quetzal, la aplicación para Windows con cursos gratuitos que publican docentes de distintas instituciones."
+    />
+    <meta name="theme-color" content="#f6f7ed" />
+    <link rel="icon" href="img/icono.png" />
+    <link rel="stylesheet" href="lenis/lenis.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Ir al contenido</a>
+
+    <div class="portada" id="inicio">
+      <header class="barra contenedor">
+        <a class="marca" href="#inicio">
+          <img src="img/icono.png" alt="" width="44" height="44" />
+          <span>Ecosistema Académico Quetzal</span>
+        </a>
+        <nav aria-label="Secciones">
+          <a href="#la-app">La app</a>
+          <a href="#instalar">Cómo instalarla</a>
+          <a href="#dudas">Dudas</a>
+        </nav>
+      </header>
+
+      <main id="contenido" class="inicio contenedor">
+        <div class="inicio-texto">
+          <h1>Aprende gratis, <span>a tu ritmo.</span></h1>
+          <p class="entrada">
+            Cursos que publican docentes de distintas instituciones, reunidos en una sola
+            aplicación. Crea tu cuenta, elige uno y empieza hoy.
+          </p>
+          <a class="boton" id="descargar" href="descargas/EcosistemaQuetzal.exe" download>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" />
+            </svg>
+            Descargar para Windows
+          </a>
+          <p class="detalle" id="aviso" aria-live="polite">
+            Pesa 54 MB. Funciona en Windows 10 y 11 de 64 bits.
+          </p>
+        </div>
+        <img
+          class="quetzal"
+          src="img/quetzal.png"
+          alt="Un quetzal parado sobre una computadora portátil con un birrete en la tapa"
+          width="844"
+          height="819"
+        />
+      </main>
+    </div>
+
+    <section class="app" id="la-app">
+      <div class="contenedor app-columnas">
+        <div class="app-texto">
+          <h2>La misma app para estudiar y para enseñar</h2>
+
+          <div class="pestanas" role="tablist" aria-label="Elige qué quieres hacer">
+            <button type="button" role="tab" id="pestana-aprender" aria-controls="panel-aprender" aria-selected="true">
+              Quiero aprender
+            </button>
+            <button type="button" role="tab" id="pestana-ensenar" aria-controls="panel-ensenar" aria-selected="false" tabindex="-1">
+              Quiero enseñar
+            </button>
+          </div>
+
+          <div role="tabpanel" id="panel-aprender" aria-labelledby="pestana-aprender" data-captura="aprender">
+            <ul class="puntos">
+              <li>
+                <h3>Encuentra qué estudiar</h3>
+                <p>Busca en el catálogo o dile al asistente qué te interesa y él te sugiere cursos.</p>
+              </li>
+              <li>
+                <h3>Practica de varias formas</h3>
+                <p>Lecturas, videos, cuestionarios, resúmenes y foros para platicar con los demás.</p>
+              </li>
+              <li>
+                <h3>Recibe comentarios al momento</h3>
+                <p>La inteligencia artificial revisa tus resúmenes y te dice qué te falta. Puedes corregir y volver a entregar.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="panel-ensenar" aria-labelledby="pestana-ensenar" data-captura="ensenar">
+            <ul class="puntos">
+              <li>
+                <h3>Pide tu perfil de maestro</h3>
+                <p>Cuéntanos tu experiencia desde la app. Un administrador revisa tu solicitud.</p>
+              </li>
+              <li>
+                <h3>Arma tu curso sin prisa</h3>
+                <p>Agrega actividades, arrástralas para ordenarlas y guarda todo como borrador hasta que esté listo.</p>
+              </li>
+              <li>
+                <h3>Dedica menos tiempo a calificar</h3>
+                <p>La inteligencia artificial hace la primera revisión y tú puedes cambiar la calificación.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="capturas">
+          <img
+            data-captura="aprender"
+            src="img/app-aprender.png"
+            alt="Pantalla Mi espacio: menú, progreso del alumno y el asistente sugiriendo un curso de programación"
+            width="1400"
+            height="856"
+          />
+          <img
+            data-captura="ensenar"
+            src="img/app-ensenar.png"
+            alt="Pantalla para organizar un curso: tres actividades en orden y el asistente proponiendo un cuestionario"
+            width="1400"
+            height="875"
+          />
+          <figcaption>Capturas de la aplicación con datos de ejemplo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="instalar contenedor" id="instalar">
+      <h2>Ábrela en cuatro pasos</h2>
+      <div class="instalar-columnas">
+        <ol class="pasos">
+          <li>
+            <h3>Descarga el archivo</h3>
+            <p>Se llama <strong>EcosistemaQuetzal.exe</strong>. Guárdalo en una carpeta que no vayas a borrar, por ejemplo Documentos.</p>
+          </li>
+          <li>
+            <h3>Haz doble clic para abrirlo</h3>
+            <p>No hay que instalar nada más. La primera vez puede tardar unos segundos.</p>
+          </li>
+          <li>
+            <h3>Si Windows te avisa, revisa el nombre</h3>
+            <p>Es normal en programas nuevos. Pulsa <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>.</p>
+          </li>
+          <li>
+            <h3>Crea tu cuenta</h3>
+            <p>Necesitas un correo y una contraseña de al menos 8 caracteres.</p>
+          </li>
+        </ol>
+
+        <figure class="aviso-windows">
+          <div class="ventana" aria-hidden="true">
+            <p class="ventana-titulo">Windows protegió su PC</p>
+            <p>Windows evitó el inicio de una aplicación desconocida. <span class="marca-texto">Más información</span></p>
+            <p class="ventana-datos">Aplicación: EcosistemaQuetzal.exe</p>
+            <p class="ventana-acciones"><span class="marca-texto">Ejecutar de todas formas</span><span>No ejecutar</span></p>
+          </div>
+          <figcaption>
+            Así se ve el aviso del paso 3. Continúa solo si dice EcosistemaQuetzal.exe y lo
+            descargaste de esta página.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="dudas" id="dudas">
+      <div class="contenedor dudas-columnas">
+        <div>
+          <h2>Lo que necesitas</h2>
+          <dl>
+            <div><dt>Sistema</dt><dd>Windows 10 u 11 de 64 bits</dd></div>
+            <div><dt>Memoria</dt><dd>4 GB, mejor con 8 GB</dd></div>
+            <div><dt>Conexión</dt><dd>Internet mientras la usas</dd></div>
+            <div><dt>Cuenta</dt><dd>Un correo electrónico</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Dudas comunes</h2>
+          <details>
+            <summary>¿Todos los cursos son gratis?</summary>
+            <p>Sí. La aplicación y todos sus cursos son gratuitos.</p>
+          </details>
+          <details>
+            <summary>¿Funciona en celular o en Mac?</summary>
+            <p>Por ahora solo en computadoras con Windows.</p>
+          </details>
+          <details>
+            <summary>¿Por qué no veo los videos o las imágenes?</summary>
+            <p>En algunos equipos con Windows 10 hace falta Microsoft Edge WebView2. Instálalo desde el sitio oficial de Microsoft y vuelve a abrir la aplicación.</p>
+          </details>
+          <details>
+            <summary>¿Cómo la quito de mi computadora?</summary>
+            <p>Borra el archivo. Tu cuenta y tu avance se conservan por si regresas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <p>Equipo Quetzal, CBTis 168. Versión 1.0, 2026.</p>
+        <a href="#inicio">Volver a la descarga</a>
+      </div>
+    </footer>
+
+    <script src="lenis/lenis.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
